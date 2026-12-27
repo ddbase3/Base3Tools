@@ -27,3 +27,7 @@ tested; unit coverage focuses on Base3Tools behavior and integration boundaries.
 
 `MobileDetect` safely handles requests without a User-Agent; its regression tests
 cover classification, version lookup, and mobile-only HTTP headers.
+
+## FullMailer
+
+FullMailer now uses Composer PHPMailer. Run the existing BASE3 composer merge and install/update before activating the release. Existing IMailer setters and mail data, including string/file and inline attachments, remain supported. The existing [mailer] configuration supports mailer (smtp/mail), smtpauth, host, port, user, pass, secure (tls/ssl/empty) and optional from/fromname. SMTP defaults to STARTTLS with normal certificate verification. SMTP authentication without encryption is rejected. No transcript is exposed in debug. PHPMailer sends messages; it is not an IMAP client.

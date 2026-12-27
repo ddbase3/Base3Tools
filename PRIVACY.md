@@ -55,3 +55,7 @@ References: `src/Base3ToolsPlugin.php`, `src/Mailer/Full/FullMailer.php`,
 `src/Downloader`, `README.md`.
 
 Change history: 2026-10-26, initial manifest-related technical inventory.
+
+## FullMailer delivery
+
+Mail content, addresses and attachments are passed to the configured SMTP provider or PHP mail. No SMTP transcript, password or content is retained by FullMailer. The operator controls transport provider and retention. The old bundled PHPMailer sources must be removed after composer installation.

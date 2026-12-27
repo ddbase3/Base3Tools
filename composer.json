@@ -1,0 +1,9 @@
+{
+	"name": "ddbase3/base3tools",
+	"_base3": {
+		"merge": true
+	},
+	"require": {
+		"phpmailer/phpmailer": "^7.4"
+	}
+}
